@@ -11,6 +11,7 @@ app = FastAPI(title="QuickFile Tools API", version="1.0.0")
 
 
 raw_origins = os.getenv("ALLOWED_ORIGINS", "http://localhost:5173")
+print(f"ALLOWED_ORIGINS: {raw_origins}")
 origins = [origin.strip() for origin in raw_origins.split(",") if origin.strip()]
 
 app.add_middleware(
