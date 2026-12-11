@@ -1,0 +1,43 @@
+# ==========================================
+# 1. Environment Variables (Strictly Ignored)
+# ==========================================
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# ==========================================
+# 2. Python / FastAPI Backend
+# ==========================================
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.db
+*.sqlite
+*.sqlite3
+
+# ==========================================
+# 3. React / Vite Frontend
+# ==========================================
+node_modules/
+dist/
+dist-ssr/
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ==========================================
+# 4. IDE / OS Files
+# ==========================================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

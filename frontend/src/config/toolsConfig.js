@@ -1,0 +1,38 @@
+export const TOOLS_LIST = [
+  {
+    id: 'compress-image',
+    title: 'Image Compressor (Target KB)',
+    description: 'Reduce JPG/PNG size to exact 20KB, 50KB or custom KB for online forms.',
+    path: '/compress-image',
+    category: 'Image',
+    badge: 'Most Popular',
+    color: 'blue',
+  },
+  {
+    id: 'exam-photo-maker',
+    title: 'Exam Photo & Date Maker',
+    description: 'Add Name & Date of Photo (DOP) and resize for SSC, UPSC, GATE forms.',
+    path: '/exam-photo-maker',
+    category: 'Exam Tools',
+    badge: 'Students',
+    color: 'indigo',
+  },
+  {
+    id: 'image-to-pdf',
+    title: 'Image to PDF Converter',
+    description: 'Convert single or multiple JPG/PNG images into one clean PDF file.',
+    path: '/image-to-pdf',
+    category: 'PDF',
+    badge: 'Fast',
+    color: 'emerald',
+  },
+  {
+    id: 'merge-pdf',
+    title: 'Merge PDF Files',
+    description: 'Combine multiple PDF documents into a single PDF in seconds.',
+    path: '/merge-pdf',
+    category: 'PDF',
+    badge: 'Free',
+    color: 'amber',
+  },
+];
